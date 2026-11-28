@@ -83,7 +83,7 @@
             return val < 1 ? val.toFixed(4) : (val < 100 ? val.toFixed(2) : Math.floor(val).toLocaleString());
         }
 
-        const socket = new WebSocket(`ws://${window.location.host}/ws/stats`);
+        const socket = new WebSocket(`wss://${window.location.host}/ws/stats`);
         socket.binaryType = "arraybuffer";
 
         socket.onopen = () => {
